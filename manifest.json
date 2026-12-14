@@ -1,6 +1,6 @@
 {
- "name": "Trade With UMAR",
- "short_name": "UMAR Bot",
+ "name": "UMAR",
+ "short_name": "UMAR",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
