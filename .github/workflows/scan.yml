@@ -1,0 +1,46 @@
+name: Scan and email trades
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+    inputs:
+      test_email:
+        description: 'Send a test email only (to check your setup)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Scan coins and email new trades
+        run: node scan.js
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/{1}/', github.repository_owner, github.event.repository.name) }}
+          COINS: ${{ vars.COINS }}
+          BALANCE: ${{ vars.BALANCE }}
+          RISK_PCT: ${{ vars.RISK_PCT }}
+          FEE_PCT: ${{ vars.FEE_PCT }}
+          INCLUDE_RUNNING: ${{ vars.INCLUDE_RUNNING }}
+          TEST_EMAIL: ${{ inputs.test_email }}
+      - name: Remember which trades were emailed
+        run: |
+          git config user.name "scanner-bot"
+          git config user.email "scanner-bot@users.noreply.github.com"
+          git add sent.json
+          git diff --cached --quiet || (git commit -m "scanner: remember emailed trades" && git push)
