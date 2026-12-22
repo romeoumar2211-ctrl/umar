@@ -570,7 +570,7 @@
    "ref": 5.735,
    "sent": 1797930059090,
    "until": 1797934500000,
-   "st": "active"
+   "st": "expired"
   },
   "SUIUSDT:1:1797922800000": {
    "sym": "SUIUSDT",
@@ -578,7 +578,7 @@
    "ref": 0.5618,
    "sent": 1797930940060,
    "until": 1797934500000,
-   "st": "active"
+   "st": "expired"
   },
   "NEARUSDT:1:1797922800000": {
    "sym": "NEARUSDT",
@@ -586,7 +586,7 @@
    "ref": 2.156,
    "sent": 1797931850417,
    "until": 1797934500000,
-   "st": "active"
+   "st": "expired"
   },
   "LINKUSDT:1:1797922800000": {
    "sym": "LINKUSDT",
@@ -594,7 +594,7 @@
    "ref": 7.686,
    "sent": 1797931850417,
    "until": 1797934500000,
-   "st": "active"
+   "st": "expired"
   }
  }
 }
