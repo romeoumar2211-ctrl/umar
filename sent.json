@@ -851,7 +851,7 @@
    "st": "pending"
   }
  ],
- "lastReport": 1797500081336,
+ "lastReport": 1798105548248,
  "pre": {
   "TRXUSDT:1:1797899400000": {
    "sym": "TRXUSDT",
@@ -932,6 +932,14 @@
    "sent": 1798047947356,
    "until": 1798050600000,
    "st": "trade"
+  },
+  "PAXGUSDT:-1:1798102800000": {
+   "sym": "PAXGUSDT",
+   "dir": -1,
+   "ref": 3625.68,
+   "sent": 1798105548248,
+   "until": 1798114500000,
+   "st": "active"
   }
  }
 }
