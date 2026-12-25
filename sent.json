@@ -998,38 +998,6 @@
    "until": 1797939000000,
    "st": "expired"
   },
-  "AVAXUSDT:1:1797922800000": {
-   "sym": "AVAXUSDT",
-   "dir": 1,
-   "ref": 5.735,
-   "sent": 1797930059090,
-   "until": 1797934500000,
-   "st": "expired"
-  },
-  "SUIUSDT:1:1797922800000": {
-   "sym": "SUIUSDT",
-   "dir": 1,
-   "ref": 0.5618,
-   "sent": 1797930940060,
-   "until": 1797934500000,
-   "st": "expired"
-  },
-  "NEARUSDT:1:1797922800000": {
-   "sym": "NEARUSDT",
-   "dir": 1,
-   "ref": 2.156,
-   "sent": 1797931850417,
-   "until": 1797934500000,
-   "st": "expired"
-  },
-  "LINKUSDT:1:1797922800000": {
-   "sym": "LINKUSDT",
-   "dir": 1,
-   "ref": 7.686,
-   "sent": 1797931850417,
-   "until": 1797934500000,
-   "st": "expired"
-  },
   "UNIUSDT:1:1798036200000": {
    "sym": "UNIUSDT",
    "dir": 1,
@@ -1084,7 +1052,7 @@
    "ref": 464,
    "sent": 1798184739352,
    "until": 1798193700000,
-   "st": "active"
+   "st": "expired"
   },
   "TRXUSDT:-1:1798184700000": {
    "sym": "TRXUSDT",
