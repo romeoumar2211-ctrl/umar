@@ -970,7 +970,7 @@
    "g": "A",
    "sig": 1798137000000,
    "sent": 1798138856347,
-   "st": "pending"
+   "st": "open"
   },
   {
    "id": "XRPUSDT:1d:1798070400000",
@@ -990,22 +990,6 @@
  ],
  "lastReport": 1798105548248,
  "pre": {
-  "TRXUSDT:1:1797899400000": {
-   "sym": "TRXUSDT",
-   "dir": 1,
-   "ref": 0.2787,
-   "sent": 1797906650314,
-   "until": 1797911100000,
-   "st": "expired"
-  },
-  "ATOMUSDT:1:1797901200000": {
-   "sym": "ATOMUSDT",
-   "dir": 1,
-   "ref": 0.907,
-   "sent": 1797909357496,
-   "until": 1797912900000,
-   "st": "expired"
-  },
   "TRXUSDT:1:1797927300000": {
    "sym": "TRXUSDT",
    "dir": 1,
