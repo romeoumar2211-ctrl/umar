@@ -1525,7 +1525,7 @@
    "ref": 0.543,
    "sent": 1798381857964,
    "until": 1798389900000,
-   "st": "active"
+   "st": "expired"
   },
   "ATOMUSDT:1:1798378200000": {
    "sym": "ATOMUSDT",
@@ -1533,7 +1533,7 @@
    "ref": 0.944,
    "sent": 1798381857964,
    "until": 1798389900000,
-   "st": "active"
+   "st": "expired"
   }
  }
 }
