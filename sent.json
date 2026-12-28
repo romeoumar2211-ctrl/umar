@@ -1678,14 +1678,6 @@
  ],
  "lastReport": 1798105548248,
  "pre": {
-  "TRXUSDT:1:1798204500000": {
-   "sym": "TRXUSDT",
-   "dir": 1,
-   "ref": 0.2863,
-   "sent": 1798206344497,
-   "until": 1798216200000,
-   "st": "expired"
-  },
   "LINKUSDT:1:1798279200000": {
    "sym": "LINKUSDT",
    "dir": 1,
@@ -1756,7 +1748,7 @@
    "ref": 3583.35,
    "sent": 1798467341167,
    "until": 1798476300000,
-   "st": "active"
+   "st": "expired"
   }
  }
 }
