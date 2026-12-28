@@ -1678,30 +1678,6 @@
  ],
  "lastReport": 1798105548248,
  "pre": {
-  "BNBUSDT:-1:1798182000000": {
-   "sym": "BNBUSDT",
-   "dir": -1,
-   "ref": 464,
-   "sent": 1798184739352,
-   "until": 1798193700000,
-   "st": "expired"
-  },
-  "TRXUSDT:-1:1798184700000": {
-   "sym": "TRXUSDT",
-   "dir": -1,
-   "ref": 0.2857,
-   "sent": 1798185657983,
-   "until": 1798196400000,
-   "st": "expired"
-  },
-  "LTCUSDT:1:1798182900000": {
-   "sym": "LTCUSDT",
-   "dir": 1,
-   "ref": 42.65,
-   "sent": 1798185657983,
-   "until": 1798194600000,
-   "st": "trade"
-  },
   "TRXUSDT:1:1798204500000": {
    "sym": "TRXUSDT",
    "dir": 1,
@@ -1773,6 +1749,14 @@
    "sent": 1798435850087,
    "until": 1798443000000,
    "st": "expired"
+  },
+  "PAXGUSDT:1:1798464600000": {
+   "sym": "PAXGUSDT",
+   "dir": 1,
+   "ref": 3583.35,
+   "sent": 1798467341167,
+   "until": 1798476300000,
+   "st": "active"
   }
  }
 }
