@@ -1,0 +1,23 @@
+name: Demo connection test
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check Binance demo
+        env:
+          K: ${{ secrets.BINANCE_DEMO_KEY }}
+          S: ${{ secrets.BINANCE_DEMO_SECRET }}
+        run: |
+          node <<'EOF'
+          const crypto = require('crypto');
+          (async () => {
+            const q = 'recvWindow=10000&timestamp=' + Date.now();
+            const sig = crypto.createHmac('sha256', process.env.S).update(q).digest('hex');
+            const r = await fetch('https://demo-fapi.binance.com/fapi/v3/balance?' + q + '&signature=' + sig, { headers: { 'X-MBX-APIKEY': process.env.K } });
+            const d = await r.json();
+            if (!r.ok) { console.log('FAILED', r.status, d.code, d.msg); process.exit(1); }
+            const u = d.find(x => x.asset === 'USDT');
+            console.log('CONNECTED. Demo USDT:', u && u.balance);
+          })();
+          EOF
