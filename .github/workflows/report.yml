@@ -1,0 +1,19 @@
+name: Trade report email
+on:
+  workflow_dispatch:
+    inputs:
+      type:
+        description: Kaunsi report
+        type: choice
+        options: [weekly, full]
+        default: weekly
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node report.js
+        env:
+          TYPE: ${{ inputs.type }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
